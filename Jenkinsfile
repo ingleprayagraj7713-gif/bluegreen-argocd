@@ -13,7 +13,7 @@ pipeline {
 
     environment {
         AWS_DEFAULT_REGION = 'us-east-1'
-        ECR_REGISTRY = '815935788190.dkr.ecr.us-east-1.amazonaws.com'
+        ECR_REGISTRY = '288839812643.dkr.ecr.us-east-1.amazonaws.com'
         ECR_REPOSITORY = 'bluegreen'
         GITHUB_CREDENTIALS_ID = 'github-write'
     }
