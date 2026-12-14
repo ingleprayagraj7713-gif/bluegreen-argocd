@@ -15,7 +15,7 @@ pipeline {
         AWS_DEFAULT_REGION = 'us-east-1'
         ECR_REGISTRY = '288839812643.dkr.ecr.us-east-1.amazonaws.com'
         ECR_REPOSITORY = 'bluegreen'
-        GITHUB_CREDENTIALS_ID = 'github-write'
+        GITHUB_CREDENTIALS_ID = 'git_hub'
     }
 
     stages {
