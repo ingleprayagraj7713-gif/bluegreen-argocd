@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: 815935788190.dkr.ecr.us-east-1.amazonaws.com/bluegreen:v1
+        image: 815935788190.dkr.ecr.us-east-1.amazonaws.com/bluegreen:v2
         ports:
         - containerPort: 80
 
