@@ -45,7 +45,7 @@ pipeline {
                     aws ecr get-login-password --region "${AWS_DEFAULT_REGION}" \
                       | docker login --username AWS --password-stdin "${ECR_REGISTRY}"
 
-                    docker build --tag "${IMAGE_URI}" ./demo
+                    docker build --tag "${IMAGE_URI}" ./green
                     docker push "${IMAGE_URI}"
                     docker logout "${ECR_REGISTRY}"
                 '''
