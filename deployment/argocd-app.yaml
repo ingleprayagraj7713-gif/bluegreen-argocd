@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: bluegreen-app
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/ingleprayagraj7713-gif/bluegreen-argocd.git
+    targetRevision: HEAD
+    path: deployment
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: demo
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

@@ -1,0 +1,31 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: bluegreen-app
+  namespace: demo
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: bluegreen
+
+  template:
+    metadata:
+      labels:
+        app: bluegreen
+    spec:
+      containers:
+      - name: nginx
+        image: 815935788190.dkr.ecr.us-east-1.amazonaws.com/relecom-frontend:v1
+        ports:
+        - containerPort: 80
+
+  strategy:
+    blueGreen:
+
+      activeService: bluegreen-active
+
+      previewService: bluegreen-preview
+
+      autoPromotionEnabled: false
